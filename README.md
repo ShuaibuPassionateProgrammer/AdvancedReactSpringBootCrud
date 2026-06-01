@@ -66,9 +66,6 @@ graph TD
 
 ## 📸 Visual Tour & User Interface
 
-> [!NOTE]
-> Save your attached screenshots in the `/screenshots` directory as labeled below to render them on GitHub.
-
 | **Dashboard Page** | **Food Inventory List** |
 |:---:|:---:|
 | ![Dashboard](./screenshots/dashboard.png) | ![Food List](./screenshots/food-list.png) |
